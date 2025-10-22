@@ -1,0 +1,43 @@
+<style>
+  .dropdown {
+    margin: 10px 0;
+  }
+  .dropdown-button {
+    background-color: #007ac2;
+    color: white;
+    padding: 10px;
+    cursor: pointer;
+    width: 100%;
+    text-align: left;
+    border: none;
+    outline: none;
+    font-size: 16px;
+  }
+  .dropdown-content {
+    padding: 10px;
+    display: none;
+    background-color: #f1f1f1;
+    border: 1px solid #ccc;
+  }
+</style>
+
+<div class="dropdown">
+  <button class="dropdown-button" onclick="toggleDropdown()"><span style="font-size:36px;">5&nbsp;&nbsp;</span>Sales Executive</button>
+  <div id="dropdown-content" class="dropdown-content">
+   
+  <p>The Sales Executive Dashboard displays overarching data that allows high-level executives to make critical decisions, directing the future of the organization.</p>
+    <p><b>Try interacting with the map.</b></p> 
+    <p></p>As you zoom into the map, the surrounding KPIs filter by the current map extent, displaying only the data that matters the most.</p>
+  </div>
+</div>
+
+<script>
+  function toggleDropdown() {
+    var content = document.getElementById("dropdown-content");
+    if (content.style.display === "block") {
+      content.style.display = "none";
+    } else {
+      content.style.display = "block";
+    }
+  }
+</script>
